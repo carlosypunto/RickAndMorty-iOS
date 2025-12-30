@@ -54,3 +54,5 @@ xcuserdata/
 !**/.swiftpm/xcode/xcshareddata/IDETemplateMacros.plist
 
 # End of https://www.toptal.com/developers/gitignore/api/macos,xcode
+
+**/.derivedData/
